@@ -1,0 +1,8 @@
+[
+  {"product": "Widget A", "quantity": 5, "unit_price": 10.00},
+  {"product": "Widget B", "quantity": 3, "unit_price": 25.50},
+  {"product": "Widget A", "quantity": 2, "unit_price": 10.00},
+  {"product": "Widget C", "quantity": 1, "unit_price": 100.00},
+  {"product": "Widget B", "quantity": 4, "unit_price": 25.50},
+  {"product": "Widget A", "quantity": 1, "unit_price": 10.00}
+]
